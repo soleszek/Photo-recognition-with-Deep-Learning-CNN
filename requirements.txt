@@ -1,0 +1,7 @@
+jupyter
+torch
+torchvision
+torchaudio
+numpy
+pandas
+matplotlib

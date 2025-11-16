@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  neuralnet:
+    build: .
+    container_name: cats-dogs-neuralnet
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
+    command: jupyter notebook --ip=0.0.0.0 --port=8888 --allow-root --no-browser
